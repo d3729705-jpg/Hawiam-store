@@ -7,6 +7,46 @@
 <meta name="description" content="Hawiam Store - اكتشف تجربة تسوق مميزة. تواصل معنا عبر واتساب للاستفسار والطلب.">
 <title>Hawiam Store | المتجر الرسمي</title>
 
+<!-- TikTok Pixel Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;
+  var ttq=w[t]=w[t]||[];
+  ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"];
+  ttq.setAndDefer=function(t,e){
+    t[e]=function(){
+      t.push([e].concat(Array.prototype.slice.call(arguments,0)))
+    }
+  };
+  for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);
+  ttq.instance=function(t){
+    for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);
+    return e
+  };
+  ttq.load=function(e,n){
+    var r="https://analytics.tiktok.com/i18n/pixel/events.js",
+    o=n&&n.partner;
+    ttq._i=ttq._i||{};
+    ttq._i[e]=[];
+    ttq._i[e]._u=r;
+    ttq._t=ttq._t||{};
+    ttq._t[e]=+new Date;
+    ttq._o=ttq._o||{};
+    ttq._o[e]=n||{};
+    n=document.createElement("script");
+    n.type="text/javascript";
+    n.async=!0;
+    n.src=r+"?sdkid="+e+"&lib="+t;
+    e=document.getElementsByTagName("script")[0];
+    e.parentNode.insertBefore(n,e)
+  };
+
+  ttq.load('DCCS6RBC77U24IQ6HJ0G');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel End -->
+
 <style>
 * {
   margin: 0;
@@ -42,8 +82,7 @@ header {
   justify-content: center;
   text-align: center;
   padding: 45px 22px;
-  background:
-    radial-gradient(ellipse at center, #292116 0%, #090909 70%);
+  background: radial-gradient(ellipse at center, #292116 0%, #090909 70%);
 }
 
 .tag {
@@ -165,7 +204,7 @@ footer {
     ونسعد بخدمتك والإجابة عن استفساراتك.
   </p>
 
-  <a class="button"
+  <a class="button whatsapp-button"
      href="https://wa.me/972526026908?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA"
      target="_blank" rel="noopener">
      <span>تواصل معنا عبر واتساب</span>
@@ -185,7 +224,7 @@ footer {
     تواصل معنا مباشرة عبر واتساب.
   </p>
 
-  <a class="button"
+  <a class="button whatsapp-button"
      href="https://wa.me/972526026908?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20Hawiam%20Store"
      target="_blank" rel="noopener">
      اطلب الآن عبر واتساب
@@ -196,6 +235,16 @@ footer {
 <footer>
   © 2026 HAWIAM STORE - جميع الحقوق محفوظة
 </footer>
+
+<script>
+document.querySelectorAll('.whatsapp-button').forEach(function(button) {
+  button.addEventListener('click', function() {
+    if (typeof ttq !== 'undefined') {
+      ttq.track('InitiateCheckout');
+    }
+  });
+});
+</script>
 
 </body>
 </html>
